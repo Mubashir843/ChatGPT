@@ -206,6 +206,9 @@
   .h-14 {
     height: calc(var(--spacing) * 14);
   }
+  .h-\[calc\(100svh-56px\)\] {
+    height: calc(100svh - 56px);
+  }
   .h-\[calc\(100vh-56px\)\] {
     height: calc(100vh - 56px);
   }
@@ -419,21 +422,6 @@
   .yys\:w-40 {
     @media (width >= 22rem) {
       width: calc(var(--spacing) * 40);
-    }
-  }
-  .yys\:w-48 {
-    @media (width >= 22rem) {
-      width: calc(var(--spacing) * 48);
-    }
-  }
-  .yys\:w-50 {
-    @media (width >= 22rem) {
-      width: calc(var(--spacing) * 50);
-    }
-  }
-  .yys\:w-68 {
-    @media (width >= 22rem) {
-      width: calc(var(--spacing) * 68);
     }
   }
   .yys\:w-80 {

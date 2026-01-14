@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@layer base {
+  body {
+    @apply font-sans;
+  }
+}
+@theme {
+  --breakpoint-xxs: 20rem;
+  --breakpoint-yys: 22rem;
+  --breakpoint-xss: 25rem;
+  --breakpoint-xs: 30rem;
+}
